@@ -1,4 +1,4 @@
-FROM ubuntu:22.04
+FROM ubuntu:24.04
 
 ARG cmakeDownloadUrl="https://github.com/Kitware/CMake/releases/download/v3.25.2/cmake-3.25.2-linux-x86_64.sh"
 ARG conanDownloadUrl="https://github.com/conan-io/conan/releases/latest/download/conan-ubuntu-64.deb"
